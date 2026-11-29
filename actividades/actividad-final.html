@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KROMA | Examen final</title>
+    <link rel="stylesheet" href="../css/paginas/actividad-final.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hero">
+        <div class="eyebrow">KROMA · Evaluación de cierre</div>
+        <h1>Examen teórico final</h1>
+        <p>
+          Demuestra lo que aprendiste en los cinco cursos. Lee cada pregunta y
+          selecciona una sola respuesta. Al finalizar recibirás tu resultado y
+          la retroalimentación de tus respuestas.
+        </p>
+      </header>
+
+      <section class="panel">
+        <h2>Instrucciones</h2>
+        <p class="muted">
+          El examen contiene 25 preguntas de selección múltiple con única
+          respuesta: cinco por cada curso. Todas las preguntas tienen el mismo
+          valor. Para aprobar necesitas obtener al menos el 80%, es decir, 20
+          respuestas correctas.
+        </p>
+        <div class="summary">
+          <div class="stat"><b>25</b><span>Preguntas</span></div>
+          <div class="stat"><b>5</b><span>Cursos evaluados</span></div>
+          <div class="stat"><b>80%</b><span>Nota mínima</span></div>
+          <div class="stat"><b>20/25</b><span>Aciertos para aprobar</span></div>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress" id="progress"></div>
+        </div>
+        <div class="muted" id="progressText">0 de 25 preguntas respondidas</div>
+      </section>
+
+      <div id="exam"></div>
+
+      <section class="panel">
+        <h2>Finalizar examen</h2>
+        <p class="muted">
+          Antes de enviar, verifica que hayas respondido las 25 preguntas. Solo
+          se permite una respuesta por pregunta.
+        </p>
+        <div class="actions">
+          <button class="btn" id="submitBtn">Calificar mi examen</button>
+          <button class="btn secondary" id="resetBtn" type="button">
+            Reiniciar examen
+          </button>
+        </div>
+        <div id="result" class="result" aria-live="polite"></div>
+        <div id="certificate" class="certificate" aria-live="polite">
+          <h3>¡Felicitaciones! Has aprobado el examen final.</h3>
+          <p class="muted">Tu certificado de reconocimiento está disponible.</p>
+          <button class="btn" id="showCertificateBtn" type="button">
+            Ver mi certificado
+          </button>
+          <div id="certificatePreview" class="certificate-preview" hidden>
+            <div class="cert-wrap">
+              <img
+                id="certificateImage"
+                alt="Certificado de reconocimiento de ProgramArte"
+                src="../assets/img/certificado/certificado-reconocimiento.jpg"
+              />
+              <div class="cert-name" id="certName"><span></span></div>
+            </div>
+            <div class="certificate-actions">
+              <button
+                class="btn secondary"
+                id="printCertificateBtn"
+                type="button"
+              >
+                Imprimir certificado
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <p class="foot">
+        La aprobación se obtiene con 20 respuestas correctas de 25 (80%). Al
+        aprobar el examen, podrás visualizar e imprimir el certificado oficial
+        de ProgramArte.
+      </p>
+    </main>
+
+    <script src="../js/paginas/actividad-final.js"></script>
+  </body>
+</html>

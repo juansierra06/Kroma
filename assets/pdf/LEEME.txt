@@ -1,0 +1,9 @@
+Coloca aquí los PDF de las lecciones, con ESTOS nombres exactos:
+
+  KROMA_guia_tipografia.pdf
+  KROMA_guia_composicion_grafica.pdf
+  KROMA_guia_identidad_visual.pdf
+  KROMA_guia_creacion_piezas_graficas.pdf
+  KROMA_material_creacion_piezas_graficas.pdf
+
+Las lecciones ya apuntan a esta carpeta.

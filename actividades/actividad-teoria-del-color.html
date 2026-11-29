@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KROMA | Laboratorio del color</title>
+    <link
+      rel="stylesheet"
+      href="../css/paginas/actividad-teoria-del-color.css"
+    />
+  </head>
+  <body>
+    <main class="activity">
+      <header class="top">
+        <p class="eyebrow">KROMA · Taller de teoría del color</p>
+        <h1>Laboratorio del color</h1>
+        <p class="intro">
+          Explora el círculo cromático y pon a prueba lo que sabes. Clasifica
+          colores, construye una armonía y encuentra parejas complementarias.
+        </p>
+        <div class="progress-wrap">
+          <div class="progress"><span id="progressBar"></span></div>
+          <span class="progress-label" id="progressLabel"
+            >0 de 3 retos completados</span
+          >
+        </div>
+      </header>
+      <div class="body">
+        <section class="challenge">
+          <div class="challenge-head">
+            <span class="number">1</span>
+            <div>
+              <h2>Clasifica los colores</h2>
+              <p class="desc">
+                Arrastra cada color a la categoría que le corresponde. En
+                celular, toca un color y después toca su categoría.
+              </p>
+            </div>
+          </div>
+          <div class="color-bank" id="colorBank">
+            <button class="swatch" draggable="true" data-color="Rojo">
+              <span class="dot" style="background: #e53935"></span>Rojo
+            </button>
+            <button class="swatch" draggable="true" data-color="Naranja">
+              <span class="dot" style="background: #fb8c00"></span>Naranja
+            </button>
+            <button class="swatch" draggable="true" data-color="Amarillo">
+              <span class="dot" style="background: #fdd835"></span>Amarillo
+            </button>
+            <button class="swatch" draggable="true" data-color="Azul">
+              <span class="dot" style="background: #1e88e5"></span>Azul
+            </button>
+            <button class="swatch" draggable="true" data-color="Verde">
+              <span class="dot" style="background: #43a047"></span>Verde
+            </button>
+            <button class="swatch" draggable="true" data-color="Violeta">
+              <span class="dot" style="background: #8e24aa"></span>Violeta
+            </button>
+          </div>
+          <div class="drop-grid">
+            <div class="dropzone" data-zone="warm">
+              <h3>Colores cálidos</h3>
+              <div class="placed"></div>
+            </div>
+            <div class="dropzone" data-zone="cool">
+              <h3>Colores fríos</h3>
+              <div class="placed"></div>
+            </div>
+          </div>
+          <p class="hint">
+            Consejo: los colores cálidos suelen asociarse con el sol y el fuego;
+            los fríos, con el agua y la vegetación.
+          </p>
+          <div class="feedback" id="feedback1"></div>
+        </section>
+        <section class="challenge">
+          <div class="challenge-head">
+            <span class="number">2</span>
+            <div>
+              <h2>Construye una armonía análoga</h2>
+              <p class="desc">
+                Selecciona tres colores que estén próximos entre sí en el
+                círculo cromático. Deben formar una secuencia de colores
+                vecinos.
+              </p>
+            </div>
+          </div>
+          <div class="choice-grid" id="analogChoices">
+            <button class="color-choice" data-color="Rojo">
+              <span class="dot" style="background: #e53935"></span>Rojo
+            </button>
+            <button class="color-choice" data-color="Naranja">
+              <span class="dot" style="background: #fb8c00"></span>Naranja
+            </button>
+            <button class="color-choice" data-color="Amarillo">
+              <span class="dot" style="background: #fdd835"></span>Amarillo
+            </button>
+            <button class="color-choice" data-color="Verde">
+              <span class="dot" style="background: #43a047"></span>Verde
+            </button>
+            <button class="color-choice" data-color="Azul">
+              <span class="dot" style="background: #1e88e5"></span>Azul
+            </button>
+            <button class="color-choice" data-color="Violeta">
+              <span class="dot" style="background: #8e24aa"></span>Violeta
+            </button>
+          </div>
+          <p class="hint">
+            Pista: prueba con rojo, naranja y amarillo, que son vecinos en el
+            círculo cromático.
+          </p>
+          <div class="feedback" id="feedback2"></div>
+        </section>
+        <section class="challenge">
+          <div class="challenge-head">
+            <span class="number">3</span>
+            <div>
+              <h2>Encuentra el color complementario</h2>
+              <p class="desc">
+                Observa el color de referencia y elige la pareja que se
+                encuentra frente a él en el círculo cromático.
+              </p>
+            </div>
+          </div>
+          <div class="target-row">
+            <span class="target"
+              ><span class="dot" style="background: #e53935"></span>Color de
+              referencia: Rojo</span
+            >
+          </div>
+          <div class="pair-options" id="complementChoices">
+            <button class="pair" data-answer="wrong1">
+              <span class="dot" style="background: #fb8c00"></span
+              ><span>Rojo + Naranja</span>
+            </button>
+            <button class="pair" data-answer="correct">
+              <span class="dot" style="background: #43a047"></span
+              ><span>Rojo + Verde</span>
+            </button>
+            <button class="pair" data-answer="wrong2">
+              <span class="dot" style="background: #8e24aa"></span
+              ><span>Rojo + Violeta</span>
+            </button>
+          </div>
+          <div class="feedback" id="feedback3"></div>
+        </section>
+        <div class="actions">
+          <button class="primary" id="checkButton">Comprobar actividad</button
+          ><button class="secondary" id="resetButton">Volver a intentar</button>
+        </div>
+        <div class="result" id="result" aria-live="polite"></div>
+        <p class="footnote">
+          Actividad demostrativa de KROMA. Las respuestas se procesan en esta
+          página; no se envían ni se guardan en un servidor.
+        </p>
+      </div>
+    </main>
+
+    <script src="../js/paginas/actividad-teoria-del-color.js"></script>
+  </body>
+</html>

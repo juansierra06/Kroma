@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>KROMA | Taller de creación de piezas gráficas</title>
+    <link
+      rel="stylesheet"
+      href="../css/paginas/actividad-creacion-de-piezas-graficas.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div>
+        <img
+          class="kroma-logo-image"
+          src="../assets/img/logo-kroma.png"
+          style="
+            width: 130px;
+            max-width: 100%;
+            height: auto;
+            max-height: 48px;
+            object-fit: contain;
+            display: block;
+            flex-shrink: 0;
+          "
+          alt="KROMA"
+        />
+        <div class="headnote">
+          Taller práctico · Creación de piezas gráficas
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Tu avance</span
+          ><strong id="progressText">0 de 5 actividades</strong>
+        </div>
+        <div class="track"><b id="progressBar"></b></div>
+      </div>
+    </header>
+    <div class="layout">
+      <aside>
+        <div class="course">RUTA DE APRENDIZAJE</div>
+        <div class="steps" id="steps"></div>
+        <div class="locked-note">
+          Completa cada reto para desbloquear el siguiente.
+        </div>
+      </aside>
+      <main id="main"></main>
+    </div>
+    <script src="../js/paginas/actividad-creacion-de-piezas-graficas.js"></script>
+  </body>
+</html>

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kroma Type Lab | Simulador</title>
+    <link
+      rel="stylesheet"
+      href="../css/paginas/actividad-composicion-grafica.css"
+    />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <img
+          class="kroma-logo-image"
+          src="../assets/img/logo-kroma.png"
+          style="
+            width: 130px;
+            max-width: 100%;
+            height: auto;
+            max-height: 48px;
+            object-fit: contain;
+            display: block;
+            flex-shrink: 0;
+          "
+          alt="KROMA"
+        />
+      </div>
+      <div class="top-label">TYPE LAB · SIMULADOR CREATIVO</div>
+      <div class="top-actions">
+        <button class="small-btn" id="resetBtn">↺ Reiniciar</button>
+        <button class="small-btn primary" id="downloadBtn">
+          ↓ Descargar diseño
+        </button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="panel palette-panel">
+        <div class="panel-head">
+          <h2>🧩 BLOQUES</h2>
+          <span>ARRASTRA O TOCA</span>
+        </div>
+        <div class="panel-body">
+          <p class="palette-note">
+            Añade elementos a tu afiche. Puedes arrastrarlos al lienzo o
+            pulsarlos para agregarlos.
+          </p>
+          <button class="block purple" draggable="true" data-type="title">
+            <span class="symbol">T</span
+            ><span>Título grande<small>Texto principal</small></span>
+          </button>
+          <button class="block yellow" draggable="true" data-type="subtitle">
+            <span class="symbol">Aa</span
+            ><span>Subtítulo<small>Texto secundario</small></span>
+          </button>
+          <button class="block pink" draggable="true" data-type="body">
+            <span class="symbol">¶</span
+            ><span>Párrafo<small>Información adicional</small></span>
+          </button>
+          <button class="block blue" draggable="true" data-type="label">
+            <span class="symbol">✦</span
+            ><span>Palabra clave<small>Un detalle llamativo</small></span>
+          </button>
+          <div class="divider"></div>
+          <button class="block green" data-action="center">
+            <span class="symbol">↔</span
+            ><span>Centrar texto<small>Alinear elemento</small></span>
+          </button>
+          <button class="block orange" data-action="bigger">
+            <span class="symbol">＋</span
+            ><span>Aumentar tamaño<small>Más protagonismo</small></span>
+          </button>
+          <button class="block pink" data-action="color">
+            <span class="symbol">◉</span
+            ><span>Cambiar color<small>Prueba otro tono</small></span>
+          </button>
+          <button class="block blue" data-action="duplicate">
+            <span class="symbol">▣</span
+            ><span>Duplicar elemento<small>Crear una copia</small></span>
+          </button>
+        </div>
+      </aside>
+
+      <section class="stage-wrap">
+        <div class="stage-toolbar">
+          <h1>Mi espacio de diseño</h1>
+          <span class="help"
+            >Selecciona un texto y muévelo por el lienzo ✦</span
+          >
+        </div>
+        <div class="stage-area" id="stageArea">
+          <div class="poster" id="poster" aria-label="Lienzo de diseño">
+            <div class="poster-hint" id="posterHint">
+              <div>
+                <strong>¡Tu lienzo está listo!</strong>Arrastra un bloque desde
+                la izquierda<br />o tócalo para empezar a crear.
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="drop-tip">
+          TIP: puedes mover cada texto arrastrándolo dentro del afiche.
+        </p>
+      </section>
+
+      <aside class="panel inspector-panel">
+        <div class="panel-head">
+          <h2>🎨 EDITAR TEXTO</h2>
+          <span id="selectedLabel">SIN SELECCIÓN</span>
+        </div>
+        <div class="panel-body" id="inspector">
+          <div class="inspector-empty" id="emptyInspector">
+            <b>✎</b>Selecciona un texto en el afiche para cambiar su apariencia.
+          </div>
+          <div id="editControls" hidden>
+            <div class="field">
+              <label>Contenido <em>ESCRIBE TU IDEA</em></label>
+              <textarea id="textContent" rows="3"></textarea>
+            </div>
+            <div class="field">
+              <label>Tipo de letra</label>
+              <select id="fontFamily">
+                <option value="Arial, sans-serif">Arial · moderna</option>
+                <option value="Georgia, serif">Georgia · clásica</option>
+                <option value="Impact, sans-serif">Impact · fuerte</option>
+                <option value="'Trebuchet MS', sans-serif">
+                  Trebuchet · amigable
+                </option>
+                <option value="'Courier New', monospace">
+                  Courier · máquina
+                </option>
+                <option value="Verdana, sans-serif">Verdana · clara</option>
+                <option value="'Times New Roman', serif">
+                  Times · editorial
+                </option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Tamaño <em id="sizeValue">48 px</em></label>
+              <input type="range" id="fontSize" min="12" max="100" value="48" />
+            </div>
+            <div class="two">
+              <div class="field">
+                <label>Color de letra</label
+                ><input type="color" id="fontColor" value="#7546d8" />
+              </div>
+              <div class="field">
+                <label>Color de fondo</label
+                ><input type="color" id="itemBg" value="#ffffff" />
+              </div>
+            </div>
+            <div class="field">
+              <label>Estilo</label>
+              <div class="toggle-row">
+                <button class="toggle" id="boldBtn"><b>B</b></button>
+                <button class="toggle" id="italicBtn"><i>I</i></button>
+                <button class="toggle" id="alignBtn">↔</button>
+              </div>
+            </div>
+            <div class="field">
+              <label
+                >Espacio entre letras <em id="spacingValue">0 px</em></label
+              >
+              <input
+                type="range"
+                id="letterSpacing"
+                min="-3"
+                max="12"
+                value="0"
+                step="1"
+              />
+            </div>
+            <div class="action-row">
+              <button class="tool-btn" id="duplicateBtn">▣ Duplicar</button>
+              <button class="tool-btn delete-btn" id="deleteBtn">
+                ✕ Eliminar
+              </button>
+            </div>
+            <div class="divider"></div>
+          </div>
+          <div class="field">
+            <label>Fondo del afiche</label>
+            <div class="bg-swatches" id="swatches">
+              <button
+                class="swatch active"
+                data-color="#ffffff"
+                style="background: #ffffff"
+                aria-label="Blanco"
+              ></button>
+              <button
+                class="swatch"
+                data-color="#fff1c7"
+                style="background: #fff1c7"
+                aria-label="Crema"
+              ></button>
+              <button
+                class="swatch"
+                data-color="#eee7ff"
+                style="background: #eee7ff"
+                aria-label="Lila"
+              ></button>
+              <button
+                class="swatch"
+                data-color="#281747"
+                style="background: #281747"
+                aria-label="Morado oscuro"
+              ></button>
+              <button
+                class="swatch"
+                data-color="#ffd9e8"
+                style="background: #ffd9e8"
+                aria-label="Rosa"
+              ></button>
+              <button
+                class="swatch"
+                data-color="#d9f4ec"
+                style="background: #d9f4ec"
+                aria-label="Menta"
+              ></button>
+            </div>
+          </div>
+          <div class="action-row">
+            <button class="tool-btn" id="gridBtn">▦ Ver cuadrícula</button>
+            <button class="tool-btn" id="frontBtn">⇧ Traer al frente</button>
+          </div>
+          <div class="status" id="status">LISTO PARA CREAR</div>
+        </div>
+      </aside>
+    </main>
+
+    <script src="../js/paginas/actividad-composicion-grafica.js"></script>
+  </body>
+</html>

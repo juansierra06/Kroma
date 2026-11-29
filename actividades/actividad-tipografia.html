@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KROMA | Taller de Tipografía</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&family=Roboto:wght@400;700;900&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/paginas/actividad-tipografia.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <img
+            class="kroma-logo-image"
+            src="../assets/img/logo-kroma.png"
+            style="
+              width: 130px;
+              max-width: 100%;
+              height: auto;
+              max-height: 48px;
+              object-fit: contain;
+              display: block;
+              flex-shrink: 0;
+            "
+            alt="KROMA"
+          />
+        </div>
+        <div>
+          <div class="nav-label">MENÚ PRINCIPAL</div>
+          <nav class="nav">
+            <a href="#" onclick="return false;"
+              ><span class="nav-icon">⌂</span>Inicio</a
+            >
+            <a href="#" class="active" onclick="return false;"
+              ><span class="nav-icon">▦</span>Mis cursos</a
+            >
+            <a href="#" onclick="return false;"
+              ><span class="nav-icon">✦</span>Actividades</a
+            >
+            <a href="#" onclick="return false;"
+              ><span class="nav-icon">▤</span>Recursos</a
+            >
+            <a href="#" onclick="return false;"
+              ><span class="nav-icon">◎</span>Comunidad</a
+            >
+          </nav>
+        </div>
+        <div class="side-note">
+          <strong>¡Sigue creando!</strong>
+          <p>Explora, experimenta y aprende diseño a tu propio ritmo.</p>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <div class="crumb">
+            Mis cursos <span> / </span> <b>Tipografía</b>
+            <span> / Taller práctico</span>
+          </div>
+          <div class="user">
+            <span class="avatar">K</span><span>Mi espacio de aprendizaje</span>
+          </div>
+        </header>
+        <section class="content">
+          <div class="eyebrow">CURSO · TIPOGRAFÍA</div>
+          <div class="heading-row">
+            <div>
+              <h1>Laboratorio tipográfico</h1>
+              <p>
+                Experimenta con las letras, organiza mensajes y crea formas con
+                tus propios trazos.
+              </p>
+            </div>
+            <div class="progress-card">
+              <div class="progress-top">
+                <span>Tu progreso</span><span id="progressText">0 de 3</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+            </div>
+          </div>
+          <div class="steps">
+            <div class="step active" id="step1">
+              <span class="num">1</span
+              ><span
+                ><strong>Diseña un anuncio</strong
+                ><small>Editor tipográfico</small></span
+              >
+            </div>
+            <div class="step" id="step2">
+              <span class="num">2</span
+              ><span
+                ><strong>Organiza el mensaje</strong
+                ><small>Jerarquía visual</small></span
+              >
+            </div>
+            <div class="step" id="step3">
+              <span class="num">3</span
+              ><span
+                ><strong>Dibuja la letra</strong
+                ><small>Forma y estructura</small></span
+              >
+            </div>
+          </div>
+
+          <section class="panel activity" id="activity1">
+            <div class="activity-head">
+              <div>
+                <h2>Actividad 1. Diseña un anuncio</h2>
+                <p>
+                  Usa las herramientas para darle personalidad y jerarquía a un
+                  mensaje.
+                </p>
+              </div>
+              <span class="tag">EDITOR TIPOGRÁFICO</span>
+            </div>
+            <div class="instruction">
+              <b>Tu reto:</b> crea un anuncio para una noche de cine. El título
+              debe destacar, la información debe ser legible y puedes combinar
+              estilos tipográficos para organizar el mensaje.
+            </div>
+            <div class="editor-grid">
+              <div class="preview-wrap">
+                <div class="poster" id="poster">
+                  <div class="poster-title" id="posterTitle">
+                    ¡NOCHE DE CINE!
+                  </div>
+                  <div class="poster-sub" id="posterSub">
+                    VIERNES · 7:00 P. M.
+                  </div>
+                  <div class="poster-info" id="posterInfo">
+                    Auditorio principal<br />Entrada gratuita para todos
+                  </div>
+                </div>
+              </div>
+              <div class="controls">
+                <div class="field">
+                  <label for="fontTitle">Tipografía del título</label
+                  ><select id="fontTitle">
+                    <option value="Roboto">Sans Serif · Roboto</option>
+                    <option value="Georgia">Serif · Georgia</option>
+                    <option value="Playfair Display">
+                      Serif · Playfair Display
+                    </option>
+                    <option value="Poppins">Sans Serif · Poppins</option>
+                    <option value="Impact">Display · Impact</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="fontSub">Tipografía de información</label
+                  ><select id="fontSub">
+                    <option value="Poppins">Sans Serif · Poppins</option>
+                    <option value="Georgia">Serif · Georgia</option>
+                    <option value="Roboto">Sans Serif · Roboto</option>
+                    <option value="Courier New">Monoespaciada · Courier</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="titleSize">Tamaño del título</label>
+                  <div class="range-row">
+                    <input
+                      id="titleSize"
+                      type="range"
+                      min="20"
+                      max="58"
+                      value="42"
+                    /><output id="sizeOut">42 px</output>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="alignment">Alineación del anuncio</label
+                  ><select id="alignment">
+                    <option value="center">Centrada</option>
+                    <option value="left">Izquierda</option>
+                    <option value="right">Derecha</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="weight">Estilo del título</label
+                  ><select id="weight">
+                    <option value="900">Extra negrita</option>
+                    <option value="700">Negrita</option>
+                    <option value="400">Regular</option>
+                  </select>
+                </div>
+                <div class="button-row">
+                  <button class="btn secondary" id="resetPoster">
+                    Restablecer</button
+                  ><button class="btn" id="checkPoster">
+                    Comprobar diseño
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="feedback" id="feedback1"></div>
+            <div class="next-row">
+              <button class="btn" id="next1" disabled>
+                Siguiente actividad →
+              </button>
+            </div>
+          </section>
+
+          <section class="panel activity hidden" id="activity2">
+            <div class="activity-head">
+              <div>
+                <h2>Actividad 2. Organiza el mensaje</h2>
+                <p>
+                  Construye una composición con una jerarquía tipográfica clara.
+                </p>
+              </div>
+              <span class="tag">ORDENAMIENTO</span>
+            </div>
+            <div class="instruction">
+              <b>Tu reto:</b> arrastra cada tarjeta hasta el espacio que
+              corresponda. El título debe tener mayor protagonismo y los datos
+              secundarios deben quedar en niveles de menor importancia. También
+              puedes tocar una tarjeta y luego un espacio para moverla.
+            </div>
+            <div class="sort-layout">
+              <div class="sort-bank">
+                <h3>ELEMENTOS DESORDENADOS</h3>
+                <div class="sort-items" id="sortBank">
+                  <div class="sort-card" draggable="true" data-id="date">
+                    <span
+                      ><span
+                        class="sample"
+                        style="font-size: 16px; color: #5148c5"
+                        >VIERNES · 7:00 P. M.</span
+                      ><br /><small>Fecha y hora</small></span
+                    ><b>⠿</b>
+                  </div>
+                  <div class="sort-card" draggable="true" data-id="title">
+                    <span
+                      ><span class="sample" style="font-size: 22px"
+                        >¡NOCHE DE CINE!</span
+                      ><br /><small>Título principal</small></span
+                    ><b>⠿</b>
+                  </div>
+                  <div class="sort-card" draggable="true" data-id="place">
+                    <span
+                      ><span class="sample" style="font-size: 17px"
+                        >Auditorio principal</span
+                      ><br /><small>Lugar del evento</small></span
+                    ><b>⠿</b>
+                  </div>
+                  <div class="sort-card" draggable="true" data-id="detail">
+                    <span
+                      ><span
+                        class="sample"
+                        style="font-size: 13px; font-weight: 400"
+                        >Entrada gratuita para todos</span
+                      ><br /><small>Información secundaria</small></span
+                    ><b>⠿</b>
+                  </div>
+                </div>
+              </div>
+              <div class="sort-target">
+                <h3>ORGANIZA LA JERARQUÍA</h3>
+                <div class="drop-slots" id="dropSlots">
+                  <div class="drop-slot" data-slot="1">
+                    <span class="slot-number">1</span
+                    ><span class="slot-hint">Mayor importancia: título</span>
+                  </div>
+                  <div class="drop-slot" data-slot="2">
+                    <span class="slot-number">2</span
+                    ><span class="slot-hint">Información complementaria</span>
+                  </div>
+                  <div class="drop-slot" data-slot="3">
+                    <span class="slot-number">3</span
+                    ><span class="slot-hint">Dato del evento</span>
+                  </div>
+                  <div class="drop-slot" data-slot="4">
+                    <span class="slot-number">4</span
+                    ><span class="slot-hint">Detalle adicional</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="button-row" style="margin-top: 16px">
+              <button class="btn secondary" id="resetSort">
+                Reiniciar orden</button
+              ><button class="btn" id="checkSort">
+                Comprobar organización
+              </button>
+            </div>
+            <div class="feedback" id="feedback2"></div>
+            <div class="next-row">
+              <button class="btn" id="next2" disabled>
+                Siguiente actividad →
+              </button>
+            </div>
+          </section>
+
+          <section class="panel activity hidden" id="activity3">
+            <div class="activity-head">
+              <div>
+                <h2>Actividad 3. Dibuja la letra</h2>
+                <p>
+                  Observa la forma tipográfica e intenta reproducirla en el
+                  lienzo.
+                </p>
+              </div>
+              <span class="tag">LABORATORIO DE DIBUJO</span>
+            </div>
+            <div class="instruction">
+              <b>Tu reto:</b> reproduce la letra de referencia en el cuadro de
+              la derecha. Observa su estructura, sus proporciones y la dirección
+              de sus trazos. No necesitas que quede perfecta: intenta conservar
+              su forma general.
+            </div>
+            <div class="draw-layout">
+              <div class="reference-box">
+                <h3>LETRA DE REFERENCIA</h3>
+                <div class="reference-letter" id="referenceLetter">A</div>
+                <div class="reference-meta">
+                  Familia: Serif · Estilo: Georgia negrita
+                </div>
+              </div>
+              <div class="canvas-box">
+                <h3>MI DIBUJO</h3>
+                <div class="canvas-shell">
+                  <canvas id="drawCanvas" width="600" height="490"></canvas>
+                </div>
+                <div class="draw-tools">
+                  <button class="selected" id="pencilTool">✎ Lápiz</button
+                  ><button id="eraserTool">⌫ Borrador</button
+                  ><button id="undoTool">↶ Deshacer</button
+                  ><button id="clearTool">Limpiar</button>
+                </div>
+                <div class="score-line" id="drawHint">
+                  Dibuja dentro del área. Usa el mouse o tu dedo.
+                </div>
+              </div>
+            </div>
+            <div class="button-row" style="margin-top: 16px">
+              <button class="btn secondary" id="newLetter">Cambiar letra</button
+              ><button class="btn" id="checkDrawing">Comprobar parecido</button>
+            </div>
+            <div class="feedback" id="feedback3"></div>
+            <div class="next-row">
+              <button class="btn" id="finishButton" disabled>
+                Finalizar taller
+              </button>
+            </div>
+            <div class="footer-note">
+              La comparación del dibujo es aproximada y se realiza directamente
+              en el navegador. Se tienen en cuenta la forma general y la
+              distribución de los trazos, no la precisión caligráfica.
+            </div>
+          </section>
+
+          <section class="panel hidden" id="completion">
+            <div class="complete">
+              <div class="medal">✦</div>
+              <div class="eyebrow">TALLER COMPLETADO</div>
+              <h2>¡Excelente trabajo!</h2>
+              <p>
+                Has superado los tres retos del Laboratorio tipográfico.
+                Practicaste jerarquía visual, organización de información y
+                reconocimiento de la forma de las letras.
+              </p>
+              <button class="btn" onclick="location.reload()">
+                Volver a realizar el taller
+              </button>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/paginas/actividad-tipografia.js"></script>
+  </body>
+</html>

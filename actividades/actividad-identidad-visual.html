@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KROMA | Taller de identidad visual</title>
+    <link
+      rel="stylesheet"
+      href="../css/paginas/actividad-identidad-visual.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <img
+          class="kroma-logo-image"
+          src="../assets/img/logo-kroma.png"
+          style="
+            width: 130px;
+            max-width: 100%;
+            height: auto;
+            max-height: 48px;
+            object-fit: contain;
+            display: block;
+            flex-shrink: 0;
+          "
+          alt="KROMA"
+        />
+        <a class="nav" href="#" onclick="return false;">⌂ &nbsp; Inicio</a>
+        <a class="nav" href="#" onclick="return false;">▤ &nbsp; Mis cursos</a>
+        <a class="nav active" href="#" onclick="return false;"
+          >✦ &nbsp; Actividades</a
+        >
+        <p class="side-note">
+          Aprende diseño gráfico<br />creando y experimentando.
+        </p>
+      </aside>
+      <main>
+        <div class="top">
+          <div class="crumb">Mis cursos / Identidad visual / Taller</div>
+          <div class="user">Estudiante &nbsp; ●</div>
+        </div>
+        <div class="course-head">
+          <div>
+            <div class="progress-label" id="progressLabel">
+              Actividad 1 de 5 · 0 % completado
+            </div>
+            <h1>Construye la identidad de una marca</h1>
+          </div>
+        </div>
+        <p class="lead">
+          En este taller crearás una marca paso a paso. Completa cada reto para
+          desbloquear el siguiente. Tus decisiones se conservarán durante todo
+          el recorrido.
+        </p>
+        <div class="progress"><i id="progressBar"></i></div>
+        <nav class="steps" id="steps">
+          <button class="step current" data-step="0">
+            <strong>1. Reconoce</strong>¿De quién es esta marca?
+          </button>
+          <button class="step" data-step="1" disabled>
+            <strong>2. Diseña</strong>Diseña el símbolo
+          </button>
+          <button class="step" data-step="2" disabled>
+            <strong>3. Personaliza</strong>Dale personalidad
+          </button>
+          <button class="step" data-step="3" disabled>
+            <strong>4. Aplica</strong>Tu marca en acción
+          </button>
+          <button class="step" data-step="4" disabled>
+            <strong>5. Presenta</strong>Presenta tu creación
+          </button>
+        </nav>
+        <section class="card" id="activityCard"></section>
+        <section class="card completion" id="completion">
+          <div class="big">✦</div>
+          <h2>¡Terminaste tu identidad visual!</h2>
+          <p>
+            Completaste los cinco retos y construiste una marca con símbolo,
+            colores, tipografía y aplicaciones gráficas.
+          </p>
+          <div id="finalMini"></div>
+          <button class="primary" onclick="goTo(4)" style="margin-top: 12px">
+            Ver mi presentación
+          </button>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/paginas/actividad-identidad-visual.js"></script>
+  </body>
+</html>

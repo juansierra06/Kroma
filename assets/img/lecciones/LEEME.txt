@@ -1,0 +1,5 @@
+Coloca aquí la portada de la lección de Creación de piezas gráficas, con este nombre exacto:
+
+  KROMA_portada_material_piezas_graficas.jpg
+
+La lección ya apunta a esta carpeta.
